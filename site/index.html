@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniFlow • Student planner</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f1;color:#193e37;font:16px/1.5 system-ui,Tahoma,sans-serif}
+main{width:min(1080px,93%);margin:auto}header,.row,nav,article{display:flex;align-items:center;gap:12px}header{padding:24px 0;justify-content:space-between}strong{font-size:24px;letter-spacing:-1px}strong i{display:inline-block;background:#174c40;color:#cefa86;border-radius:12px;padding:2px 10px;margin-right:8px}
+button,input,select{font:inherit;border:1px solid #d5ded6;border-radius:12px;padding:10px 15px;background:white;color:inherit;min-width:0}button{cursor:pointer;font-weight:600}button:hover{border-color:#489976}button:focus-visible{outline:3px solid #e39745}
+section{background:#12483d;color:white;border-radius:26px;padding:30px 4%;position:relative;overflow:hidden}
+svg{position:absolute;right:-25px;top:-50px;opacity:.65} [dir=rtl] svg{right:auto;left:-25px;transform:scaleX(-1)}
+h1{font-size:clamp(28px,5vw,46px);margin:2px 0 24px;letter-spacing:-1px}small{color:#61766d}section small{color:#d2eddf}section>*:not(svg){position:relative}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats div{padding:14px 20px;background:#245b4e;border-radius:16px}.stats div:first-child{background:#d4fc90;color:#173c34}.stats b{font-size:28px;display:block}
+nav{margin:22px 0;flex-wrap:wrap;gap:5px}nav button{background:transparent;border-color:transparent}button.active,form button{background:#174c40;color:white}
+aside{background:white;border-radius:22px;padding:22px 3%;border:1px solid #e1e6de}h2{margin:0;font-size:21px}form{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;align-items:end}label{flex:1;min-width:130px;font-size:14px;font-weight:600}label:first-child{flex:2}input,select{width:100%;margin-top:5px;font-size:16px;font-weight:400}
+article{border-top:1px solid #ebeee9;padding:14px 0}article span{flex:1;overflow-wrap:anywhere}article button{padding:3px 10px;border:none;font-size:20px}article b{background:#fef0d9;color:#895218;padding:5px 10px;border-radius:9px;font-size:14px}article input{width:20px;height:20px;accent-color:#175c48}input:checked+span{text-decoration:line-through;color:#708579}footer{margin:18px 0 40px;text-align:center}p{padding:25px;text-align:center;background:#f5f8f3;border-radius:12px}
+@media(max-width:600px){.stats div{padding:10px;font-size:12px}.stats b{font-size:21px}nav button{flex:1 1 43%;padding:8px}article{gap:6px}svg{opacity:.25}header button{padding:6px;font-size:14px}form button{flex:auto}}
+</style>
+<main><header><strong dir="ltr"><i>∿</i>UniFlow</strong><div class="row"><button id="sample"></button><button id="language"></button></div></header>
+<section><svg width="420" height="320" viewBox="0 0 420 320" aria-hidden="true"><g fill="none" stroke="#baf394" transform="rotate(-35 210 160)" id="rings"></g></svg><small id="date"></small><h1></h1><div class="stats"></div></section>
+<nav></nav><aside><h2></h2><form></form><div id="list" aria-live="polite"></div></aside><footer><small></small></footer></main>
+<script src="core.js"></script><script src="app.js"></script></html>
